@@ -58,7 +58,7 @@ export class EmailHelper {
     try {
       await this.getTransporter().sendMail({
         from: `"Talentree" <${
-          process.env.EMAIL_FROM_ADDRESS || 'no-reply@talentree.com'
+          process.env.EMAIL_FROM_ADDRESS || 'no-reply@talentree.cl'
         }>`,
         to,
         subject,
