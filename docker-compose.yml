@@ -72,9 +72,13 @@ services:
       CACHE_MAX: ${CACHE_MAX:-1000}
 
       # Email Configuration
+      # Sin MAIL_HOST el helper cae a smtp.gmail.com. En producción va Amazon SES:
+      # MAIL_HOST=email-smtp.us-east-2.amazonaws.com, MAIL_PORT=587.
+      MAIL_HOST: ${MAIL_HOST:-}
+      MAIL_PORT: ${MAIL_PORT:-}
       MAIL_USER: ${MAIL_USER:-}
       MAIL_PASSWORD: ${MAIL_PASSWORD:-}
-      EMAIL_FROM_ADDRESS: ${EMAIL_FROM_ADDRESS:-no-reply@talentree.com}
+      EMAIL_FROM_ADDRESS: ${EMAIL_FROM_ADDRESS:-no-reply@talentree.cl}
       FRONTEND_URL: ${FRONTEND_URL:-http://localhost:5173}
 
       # AWS S3 Configuration
